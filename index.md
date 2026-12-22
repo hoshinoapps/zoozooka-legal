@@ -1,83 +1,142 @@
 # 동물 포격대 개인정보처리방침
 
-시행일: 2026년 12월 14일  
+시행일: 2026년 12월 22일  
 개발자: Hoshino App Studio
 
-이 개인정보처리방침은 모바일 게임 "동물 포격대"(영문명 Zoozooka : Cannon Battle, 이하 "게임")에 적용됩니다. 게임의 개발자는 Hoshino App Studio입니다. 결론부터 말씀드리면, 이 게임은 이용자의 개인정보를 수집하지 않습니다.
+Hoshino App Studio(이하 "개발자")는 모바일 게임 「동물 포격대」(영문명 Zoozooka : Cannon Battle, 이하 "게임")를 이용하는 분의 개인정보를 소중히 다루며, 「개인정보 보호법」 등 관련 법령을 지킵니다. 이 방침은 게임이 어떤 정보를 어떻게 다루는지 알려 드립니다.
 
-## 1. 수집하는 개인정보
+## 1. 개발자가 직접 수집하는 정보
 
-게임은 어떤 개인정보도 수집하지 않습니다. 회원가입이나 로그인이 없으며, 이름, 이메일 주소, 전화번호, 위치 정보, 연락처, 사진, 기기 식별자, 광고 식별자 등을 수집하지 않습니다.
+게임에는 회원가입이나 로그인이 없습니다. 개발자는 이름, 이메일, 전화번호 같은 개인정보를 직접 수집하지 않으며, 별도의 서버로 전송하지도 않습니다.
 
-## 2. 기기에만 저장되는 정보
+게임 진행 상황(스테이지 기록, 코인, 에너지, 퀘스트, 소리 설정 등)은 이용자의 기기 안에만 저장됩니다. 앱을 삭제하면 이 정보도 함께 지워집니다.
 
-게임 진행 상황과 설정은 이용자의 기기 안(로컬 저장소)에만 저장됩니다. 이 정보는 개발자나 다른 누구에게도 전송되지 않습니다. 앱을 삭제하거나 기기 설정에서 앱 데이터를 지우면 함께 삭제되며, 삭제된 뒤에는 되살릴 수 없습니다.
+## 2. 광고(Google AdMob)
 
-## 3. 인터넷 연결과 외부 전송
+게임은 무료로 제공되며, 운영을 위해 Google LLC의 광고 서비스인 Google AdMob을 사용합니다. 광고를 보여 주는 과정에서 AdMob이 다음 정보를 자동으로 수집할 수 있습니다.
 
-게임은 인터넷 연결 없이 플레이할 수 있으며, 게임 데이터를 외부 서버로 보내지 않습니다.
+- 광고 ID(Android 광고 ID)
+- IP 주소와 이를 바탕으로 추정한 대략적인 위치
+- 기기 정보(기기 모델, 운영체제 버전, 언어 설정 등)
+- 광고 노출·클릭 등 광고 이용 기록
+- 앱 비정상 종료 등 진단 정보
 
-## 4. 광고, 분석 도구, 제3자 제공
+이 정보는 광고 표시, 광고 성과 측정, 부정 클릭 방지, 이용자 관심사에 맞춘 광고 제공에 쓰입니다. 정보 처리에 관한 자세한 내용은 Google의 정책을 참고해 주세요.
 
-게임에는 광고, 분석 도구, 제3자 SDK가 들어 있지 않습니다. 수집하는 정보가 없으므로 개인정보를 제3자에게 제공하거나 판매하지 않으며, 처리를 위탁하지도 않습니다.
+- Google 개인정보처리방침: https://policies.google.com/privacy
+- Google이 파트너 앱의 정보를 사용하는 방법: https://policies.google.com/technologies/partner-sites
 
-## 5. Google Play
+유럽경제지역(EEA), 영국, 스위스 등 동의가 필요한 지역에서는 게임을 처음 실행할 때 광고 동의 화면이 나오며, 이용자가 선택한 대로 광고가 제공됩니다.
 
-게임은 Google Play를 통해 배포됩니다. 게임을 설치하거나 업데이트할 때 Google이 자체 방침에 따라 정보를 수집할 수 있으며, 이는 개발자가 관리하지 않습니다. 자세한 내용은 Google 개인정보처리방침(https://policies.google.com/privacy)을 확인해 주세요.
+## 3. 맞춤형 광고 거부 방법
 
-## 6. 아동의 개인정보
+- Android 기기의 **설정 → 개인정보 보호(또는 Google) → 광고**에서 광고 ID를 재설정하거나 삭제할 수 있습니다.
+- 광고 ID를 삭제하면 관심사 기반 맞춤형 광고가 표시되지 않습니다. 이 경우에도 일반 광고는 나올 수 있습니다.
+- 게임 내 "광고 제거" 상품을 구매하면 전면 광고가 나오지 않습니다. 이용자가 직접 선택하는 보상형 광고는 계속 볼 수 있습니다.
 
-개발자는 만 13세 미만 아동을 포함하여 누구에게서도 의도적으로 정보를 수집하지 않습니다. 게임에는 개인정보를 수집하는 기능이 없습니다. 궁금한 점이 있는 보호자는 아래 연락처로 문의해 주세요.
+## 4. 인앱 결제
 
-## 7. 방침의 변경
+게임 안의 유료 상품은 Google Play 결제 시스템으로 판매됩니다. 결제 정보(카드 번호 등)는 Google이 처리하며 개발자는 이를 받거나 저장하지 않습니다. 개발자는 구매가 완료되었다는 결과만 받아 상품을 지급합니다.
 
-법령이나 게임 기능이 바뀌면 이 방침을 고칠 수 있습니다. 고친 방침은 이 페이지에 바뀐 시행일과 함께 게시합니다. 정보 처리 방식이 달라지는 경우에는 그 변경이 적용되기 전에 이 페이지를 먼저 고쳐 알립니다.
+## 5. 개인정보의 국외 이전
 
-## 8. 문의
+광고 제공을 위해 2항의 정보가 아래와 같이 국외로 이전됩니다.
 
-이 방침이나 개인정보에 관해 궁금한 점은 아래로 연락해 주세요.  
-개인정보 보호 담당: Hoshino App Studio  
-이메일: hoshino.appstudio@gmail.com
+| 구분 | 내용 |
+|---|---|
+| 이전받는 자 | Google LLC (연락처: https://support.google.com/policies) |
+| 이전되는 국가 | 미국 등 Google이 서버를 운영하는 국가 |
+| 이전 항목 | 2항에 적힌 광고 ID, IP 주소, 기기 정보, 광고 이용 기록, 진단 정보 |
+| 이전 시기와 방법 | 게임에서 광고를 불러오거나 볼 때 네트워크로 전송 |
+| 이용 목적 | 광고 표시, 광고 성과 측정, 부정 이용 방지, 맞춤형 광고 |
+| 보유 및 이용 기간 | Google 개인정보처리방침에서 정한 기간 |
+
+국외 이전을 원하지 않으면 3항의 방법으로 광고 ID를 삭제하거나 앱을 삭제할 수 있습니다. 다만 광고는 게임 운영에 필요하므로 광고 정보 전송을 완전히 막은 채로 게임을 이용하기는 어렵습니다.
+
+## 6. 보유 기간과 파기
+
+개발자는 개인정보를 직접 보관하지 않습니다. 기기에 저장된 게임 기록은 앱을 삭제하면 즉시 지워집니다. Google이 수집한 정보는 Google의 정책에 따라 보관·파기됩니다.
+
+## 7. 아동의 개인정보
+
+게임은 만 13세 미만 아동을 대상으로 하지 않습니다. 개발자는 만 13세 미만 아동의 개인정보를 알면서 수집하지 않습니다. 보호자께서 자녀의 정보가 수집되었다고 생각하시면 아래 연락처로 알려 주세요.
+
+## 8. 이용자의 권리
+
+이용자는 언제든지 자신의 개인정보에 대해 열람, 정정, 삭제, 처리 정지를 요구할 수 있습니다. 개발자가 직접 보관하는 정보는 없으며, 광고 관련 정보는 3항의 방법이나 Google 계정 설정(https://myadcenter.google.com)에서 관리할 수 있습니다. 문의가 있으면 아래 연락처로 알려 주세요.
+
+## 9. 개인정보 보호책임자
+
+- 개발자: Hoshino App Studio
+- 이메일: hoshino.appstudio@gmail.com
+
+## 10. 방침의 변경
+
+이 방침이 바뀌면 이 페이지에 새 내용과 시행일을 게시합니다.
 
 ---
 
 # Zoozooka : Cannon Battle Privacy Policy
 
-Effective date: December 14, 2026  
+Effective date: December 22, 2026  
 Developer: Hoshino App Studio
 
-This Privacy Policy applies to the mobile game Zoozooka : Cannon Battle (Korean title: 동물 포격대, the "Game"), made by Hoshino App Studio ("we", "us"). In short: the Game does not collect any personal data.
+Hoshino App Studio ("we") makes the mobile game Zoozooka : Cannon Battle (Korean title: 동물 포격대, the "Game"). This policy explains what information the Game handles and how.
 
 ## 1. Information we collect
 
-We do not collect any personal data. The Game has no accounts or sign-in, and we do not collect your name, email address, phone number, location, contacts, photos, device identifiers, advertising ID or any other personal information.
+The Game has no sign-up or login. We do not collect your name, email address, phone number or any other personal information, and the Game does not send data to our own servers.
 
-## 2. Data stored only on your device
+Your game progress (stages, coins, energy, quests, sound settings) is stored only on your device. Uninstalling the Game deletes it.
 
-Your game progress and settings are saved only on your device (local storage). They are never sent to us or to anyone else. They are deleted when you uninstall the Game or clear its app data in your device settings, and they cannot be recovered after that.
+## 2. Advertising (Google AdMob)
 
-## 3. Internet and data transfer
+The Game is free and shows ads through Google AdMob, a service of Google LLC. To show ads, AdMob may automatically collect:
 
-The Game can be played without an internet connection and does not send game data to any external server.
+- your device's advertising ID (Android Advertising ID)
+- your IP address and an approximate location derived from it
+- device information such as model, OS version and language
+- ad interactions such as impressions and clicks
+- diagnostic information such as crash data
 
-## 4. Ads, analytics and third parties
+Google uses this information to show and measure ads, prevent fraud, and personalize ads. For details, see:
 
-The Game contains no ads, no analytics tools and no third-party SDKs. Because we collect nothing, we do not share, sell or transfer personal data to anyone, and no one processes it on our behalf.
+- Google Privacy Policy: https://policies.google.com/privacy
+- How Google uses information from sites or apps that use its services: https://policies.google.com/technologies/partner-sites
 
-## 5. Google Play
+In regions where consent is required (such as the EEA, the UK and Switzerland), a consent form appears the first time you open the Game, and ads follow your choice.
 
-The Game is distributed through Google Play. When you install or update it, Google may collect information under its own policy, which we do not control. Please see the Google Privacy Policy (https://policies.google.com/privacy).
+## 3. Your ad choices
 
-## 6. Children's privacy
+- On Android, go to **Settings → Privacy (or Google) → Ads** to reset or delete your advertising ID.
+- If you delete your advertising ID, you will no longer see personalized ads. You may still see non-personalized ads.
+- Buying the in-game "Remove Ads" item turns off interstitial ads. Rewarded ads that you choose to watch stay available.
 
-We do not knowingly collect any data from anyone, including children under 13. The Game has no features that collect personal data. If you are a parent or guardian and have questions, please contact us.
+## 4. In-app purchases
 
-## 7. Changes to this policy
+Paid items are sold through Google Play Billing. Google handles your payment details; we never receive or store them. We only receive confirmation that a purchase succeeded so that we can deliver the item.
 
-We may update this policy if the law or the Game changes. Any update will be posted on this page with a revised effective date. If our data practices change, we will update this page before the change takes effect.
+## 5. International transfer
 
-## 8. Contact
+The information in section 2 is sent to Google LLC and may be processed in the United States and other countries where Google operates. Google keeps it for the periods set out in its privacy policy.
 
-If you have questions about this policy or your privacy, please contact us.  
-Privacy contact: Hoshino App Studio  
-Email: hoshino.appstudio@gmail.com
+## 6. Retention and deletion
+
+We do not keep personal information ourselves. Game data on your device is deleted when you uninstall the Game. Information collected by Google is kept and deleted under Google's policies.
+
+## 7. Children
+
+The Game is not directed to children under 13. We do not knowingly collect personal information from children under 13. If you believe a child's information has been collected, please contact us.
+
+## 8. Your rights
+
+You may ask to access, correct, delete or stop the processing of your personal information. We hold none ourselves. You can manage ad-related information as described in section 3 or at https://myadcenter.google.com. Contact us with any questions.
+
+## 9. Contact
+
+- Developer: Hoshino App Studio
+- Email: hoshino.appstudio@gmail.com
+
+## 10. Changes
+
+If this policy changes, we will post the new version and its effective date on this page.
