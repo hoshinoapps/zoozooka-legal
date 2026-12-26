@@ -1,6 +1,6 @@
 # 동물 포격대 개인정보처리방침
 
-시행일: 2026년 12월 22일  
+시행일: 2026년 12월 27일  
 개발자: Hoshino App Studio
 
 Hoshino App Studio(이하 "개발자")는 모바일 게임 「동물 포격대」(영문명 Zoozooka : Cannon Battle, 이하 "게임")를 이용하는 분의 개인정보를 소중히 다루며, 「개인정보 보호법」 등 관련 법령을 지킵니다. 이 방침은 게임이 어떤 정보를 어떻게 다루는지 알려 드립니다.
@@ -9,7 +9,7 @@ Hoshino App Studio(이하 "개발자")는 모바일 게임 「동물 포격대�
 
 게임에는 회원가입이나 로그인이 없습니다. 개발자는 이름, 이메일, 전화번호 같은 개인정보를 직접 수집하지 않으며, 별도의 서버로 전송하지도 않습니다.
 
-게임 진행 상황(스테이지 기록, 코인, 에너지, 퀘스트, 소리 설정 등)은 이용자의 기기 안에만 저장됩니다. 앱을 삭제하면 이 정보도 함께 지워집니다.
+게임 진행 상황(스테이지 기록, 코인, 에너지, 퀘스트, 소리 설정, 구매한 상품의 지급 기록 등)은 이용자의 기기 안에만 저장됩니다. 앱을 삭제하면 이 정보도 함께 지워집니다.
 
 ## 2. 광고(Google AdMob)
 
@@ -32,30 +32,47 @@ Hoshino App Studio(이하 "개발자")는 모바일 게임 「동물 포격대�
 
 - Android 기기의 **설정 → 개인정보 보호(또는 Google) → 광고**에서 광고 ID를 재설정하거나 삭제할 수 있습니다.
 - 광고 ID를 삭제하면 관심사 기반 맞춤형 광고가 표시되지 않습니다. 이 경우에도 일반 광고는 나올 수 있습니다.
-- 게임 내 "광고 제거" 상품을 구매하면 전면 광고가 나오지 않습니다. 이용자가 직접 선택하는 보상형 광고는 계속 볼 수 있습니다.
+- 게임의 광고는 이용자가 "광고 보기" 버튼을 직접 눌렀을 때만 나오는 보상형 광고입니다. 저절로 뜨는 전면 광고는 없습니다. "광고 패스"를 구매하면 광고를 보지 않고 보상을 바로 받습니다.
 
 ## 4. 인앱 결제
 
-게임 안의 유료 상품은 Google Play 결제 시스템으로 판매됩니다. 결제 정보(카드 번호 등)는 Google이 처리하며 개발자는 이를 받거나 저장하지 않습니다. 개발자는 구매가 완료되었다는 결과만 받아 상품을 지급합니다.
+게임에는 유료 상품(일회성 상품)이 있으며, Google Play 결제 시스템으로 판매됩니다.
+
+**결제 수단 정보.** 카드 번호 같은 결제 수단 정보는 Google이 이용자에게서 직접 받아 처리합니다. 개발자는 이를 받거나 저장하지 않습니다. 구매 내역 확인과 환불은 Google Play의 정책을 따릅니다.
+
+**게임이 받는 정보.** 게임은 Google Play에서 구매 결과(상품 ID, 주문 번호 등)를 받습니다. 이 정보는 구매한 상품을 게임 안 우편함으로 지급하고, 같은 주문이 두 번 지급되지 않게 하는 데만 쓰입니다. 이용자의 기기 안에 저장되며 개발자의 서버로 전송되지 않습니다.
+
+**Unity로 전송되는 정보.** 게임은 결제 기능에 Unity Technologies의 Unity In-App Purchasing을 사용합니다. 이용자가 구매를 진행하면 이 도구가 다음 정보를 Unity로 전송합니다.
+
+- 구매·거래 정보(상품, 가격, 통화, 주문 번호 등 Google Play가 돌려준 구매 데이터)
+- 앱 설치 식별자와 세션 식별자
+- 기기 정보(기기 모델, 운영체제 버전, 언어 설정 등)
+- IP 주소를 바탕으로 추정한 대략적인 위치(국가)
+
+Unity는 이 정보를 결제 서비스 운영(중복 거래 확인 등)과 매출 집계에 사용합니다. 게임은 광고 ID를 Unity로 보내지 않습니다. 자세한 내용은 Unity의 개인정보처리방침을 참고해 주세요.
+
+- Unity 개인정보처리방침: https://unity.com/legal/game-player-and-app-user-privacy-policy
+
+유료 상품의 구매를 진행하지 않으면 위의 결제 관련 정보는 전송되지 않습니다.
 
 ## 5. 개인정보의 국외 이전
 
-광고 제공을 위해 2항의 정보가 아래와 같이 국외로 이전됩니다.
+광고 제공과 결제 처리를 위해 2항과 4항의 정보가 아래와 같이 국외로 이전됩니다.
 
-| 구분 | 내용 |
-|---|---|
-| 이전받는 자 | Google LLC (연락처: https://support.google.com/policies) |
-| 이전되는 국가 | 미국 등 Google이 서버를 운영하는 국가 |
-| 이전 항목 | 2항에 적힌 광고 ID, IP 주소, 기기 정보, 광고 이용 기록, 진단 정보 |
-| 이전 시기와 방법 | 게임에서 광고를 불러오거나 볼 때 네트워크로 전송 |
-| 이용 목적 | 광고 표시, 광고 성과 측정, 부정 이용 방지, 맞춤형 광고 |
-| 보유 및 이용 기간 | Google 개인정보처리방침에서 정한 기간 |
+| 구분 | 광고 | 결제 |
+|---|---|---|
+| 이전받는 자 | Google LLC (연락처: https://support.google.com/policies) | Unity Technologies (연락처: https://unity.com/legal/game-player-and-app-user-privacy-policy) |
+| 이전되는 국가 | 미국 등 Google이 서버를 운영하는 국가 | 미국 등 Unity가 서버를 운영하는 국가 |
+| 이전 항목 | 2항에 적힌 광고 ID, IP 주소, 기기 정보, 광고 이용 기록, 진단 정보 | 4항에 적힌 구매·거래 정보, 설치·세션 식별자, 기기 정보, 대략적인 위치(국가) |
+| 이전 시기와 방법 | 게임에서 광고를 불러오거나 볼 때 네트워크로 전송 | 게임에서 구매를 진행할 때 네트워크로 전송 |
+| 이용 목적 | 광고 표시, 광고 성과 측정, 부정 이용 방지, 맞춤형 광고 | 결제 서비스 운영, 중복 거래 확인, 매출 집계 |
+| 보유 및 이용 기간 | Google 개인정보처리방침에서 정한 기간 | Unity 개인정보처리방침에서 정한 기간 |
 
-국외 이전을 원하지 않으면 3항의 방법으로 광고 ID를 삭제하거나 앱을 삭제할 수 있습니다. 다만 광고는 게임 운영에 필요하므로 광고 정보 전송을 완전히 막은 채로 게임을 이용하기는 어렵습니다.
+국외 이전을 원하지 않으면 3항의 방법으로 광고 ID를 삭제하거나 앱을 삭제할 수 있습니다. 다만 광고는 게임 운영에 필요하므로 광고 정보 전송을 완전히 막은 채로 게임을 이용하기는 어렵습니다. 결제 관련 정보는 유료 상품의 구매를 진행하지 않으면 전송되지 않습니다.
 
 ## 6. 보유 기간과 파기
 
-개발자는 개인정보를 직접 보관하지 않습니다. 기기에 저장된 게임 기록은 앱을 삭제하면 즉시 지워집니다. Google이 수집한 정보는 Google의 정책에 따라 보관·파기됩니다.
+개발자는 개인정보를 직접 보관하지 않습니다. 기기에 저장된 게임 기록은 앱을 삭제하면 즉시 지워집니다. Google과 Unity가 수집한 정보는 각 회사의 정책에 따라 보관·파기됩니다.
 
 ## 7. 아동의 개인정보
 
@@ -63,7 +80,7 @@ Hoshino App Studio(이하 "개발자")는 모바일 게임 「동물 포격대�
 
 ## 8. 이용자의 권리
 
-이용자는 언제든지 자신의 개인정보에 대해 열람, 정정, 삭제, 처리 정지를 요구할 수 있습니다. 개발자가 직접 보관하는 정보는 없으며, 광고 관련 정보는 3항의 방법이나 Google 계정 설정(https://myadcenter.google.com)에서 관리할 수 있습니다. 문의가 있으면 아래 연락처로 알려 주세요.
+이용자는 언제든지 자신의 개인정보에 대해 열람, 정정, 삭제, 처리 정지를 요구할 수 있습니다. 개발자가 직접 보관하는 정보는 없으며, 광고 관련 정보는 3항의 방법이나 Google 계정 설정(https://myadcenter.google.com)에서 관리할 수 있습니다. 구매 내역은 Google Play 앱의 '결제 및 정기 결제' 메뉴에서 확인할 수 있습니다. Unity가 처리하는 정보는 Unity 개인정보처리방침에 안내된 방법으로 요청할 수 있습니다. 문의가 있으면 아래 연락처로 알려 주세요.
 
 ## 9. 개인정보 보호책임자
 
@@ -78,7 +95,7 @@ Hoshino App Studio(이하 "개발자")는 모바일 게임 「동물 포격대�
 
 # Zoozooka : Cannon Battle Privacy Policy
 
-Effective date: December 22, 2026  
+Effective date: December 27, 2026  
 Developer: Hoshino App Studio
 
 Hoshino App Studio ("we") makes the mobile game Zoozooka : Cannon Battle (Korean title: 동물 포격대, the "Game"). This policy explains what information the Game handles and how.
@@ -87,7 +104,7 @@ Hoshino App Studio ("we") makes the mobile game Zoozooka : Cannon Battle (Korean
 
 The Game has no sign-up or login. We do not collect your name, email address, phone number or any other personal information, and the Game does not send data to our own servers.
 
-Your game progress (stages, coins, energy, quests, sound settings) is stored only on your device. Uninstalling the Game deletes it.
+Your game progress (stages, coins, energy, quests, sound settings, and a record of the purchases delivered to you) is stored only on your device. Uninstalling the Game deletes it.
 
 ## 2. Advertising (Google AdMob)
 
@@ -110,19 +127,36 @@ In regions where consent is required (such as the EEA, the UK and Switzerland), 
 
 - On Android, go to **Settings → Privacy (or Google) → Ads** to reset or delete your advertising ID.
 - If you delete your advertising ID, you will no longer see personalized ads. You may still see non-personalized ads.
-- Buying the in-game "Remove Ads" item turns off interstitial ads. Rewarded ads that you choose to watch stay available.
+- The only ads in the Game are rewarded ads that play when you press a "Watch ad" button yourself. There are no interstitial ads that open on their own. If you buy the "Ad Pass", you collect those rewards right away without watching ads.
 
 ## 4. In-app purchases
 
-Paid items are sold through Google Play Billing. Google handles your payment details; we never receive or store them. We only receive confirmation that a purchase succeeded so that we can deliver the item.
+The Game offers paid items (one-time products), sold through Google Play's billing system.
+
+**Payment details.** Google collects your payment details, such as card numbers, directly from you and handles them. We never receive or store them. Purchase history and refunds follow Google Play's policies.
+
+**What the Game receives.** Google Play returns the result of a purchase (such as the product ID and order number). The Game uses it only to deliver your items to the in-game Mailbox and to make sure the same order is not delivered twice. It is stored on your device and is not sent to any server of ours.
+
+**Information sent to Unity.** Purchases are handled with Unity In-App Purchasing, a tool from Unity Technologies. When you go through a purchase, it sends Unity:
+
+- purchase and transaction information (product, price, currency, order number and other purchase data returned by Google Play)
+- an app installation identifier and session identifiers
+- device information such as model, OS version and language
+- an approximate location (country) derived from your IP address
+
+Unity uses this information to run its purchasing service (for example, to detect duplicate transactions) and for revenue reporting. The Game does not send your advertising ID to Unity. For details, see:
+
+- Unity Privacy Policy: https://unity.com/legal/game-player-and-app-user-privacy-policy
+
+None of this purchase-related information is sent unless you start a purchase.
 
 ## 5. International transfer
 
-The information in section 2 is sent to Google LLC and may be processed in the United States and other countries where Google operates. Google keeps it for the periods set out in its privacy policy.
+The information in section 2 is sent to Google LLC, and the information in section 4 is sent to Unity Technologies. Each may process it in the United States and other countries where it operates, and keeps it for the periods set out in its own privacy policy.
 
 ## 6. Retention and deletion
 
-We do not keep personal information ourselves. Game data on your device is deleted when you uninstall the Game. Information collected by Google is kept and deleted under Google's policies.
+We do not keep personal information ourselves. Game data on your device is deleted when you uninstall the Game. Information collected by Google and Unity is kept and deleted under their own policies.
 
 ## 7. Children
 
@@ -130,7 +164,7 @@ The Game is not directed to children under 13. We do not knowingly collect perso
 
 ## 8. Your rights
 
-You may ask to access, correct, delete or stop the processing of your personal information. We hold none ourselves. You can manage ad-related information as described in section 3 or at https://myadcenter.google.com. Contact us with any questions.
+You may ask to access, correct, delete or stop the processing of your personal information. We hold none ourselves. You can manage ad-related information as described in section 3 or at https://myadcenter.google.com. You can see your purchase history in the Google Play app under Payments & subscriptions. For information handled by Unity, use the methods described in Unity's privacy policy. Contact us with any questions.
 
 ## 9. Contact
 
