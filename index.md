@@ -9,7 +9,7 @@ Hoshino App Studio(이하 "개발자")는 모바일 게임 「동물 포격대�
 
 게임에는 회원가입이나 로그인이 없습니다. 개발자는 이름, 이메일, 전화번호 같은 개인정보를 직접 수집하지 않으며, 별도의 서버로 전송하지도 않습니다.
 
-게임 진행 상황(스테이지 기록, 코인, 에너지, 퀘스트, 소리 설정, 구매한 상품의 지급 기록 등)은 이용자의 기기 안에만 저장됩니다. 앱을 삭제하면 이 정보도 함께 지워집니다.
+게임 진행 상황(스테이지 기록, 코인, 에너지, 퀘스트, 소리·알림 설정, 약관에 동의한 기록, 구매한 상품의 지급 기록 등)은 이용자의 기기 안에만 저장됩니다. 앱을 삭제하면 이 정보도 함께 지워집니다.
 
 ## 2. 광고(Google AdMob)
 
@@ -55,7 +55,15 @@ Unity는 이 정보를 결제 서비스 운영(중복 거래 확인 등)과 매�
 
 유료 상품의 구매를 진행하지 않으면 위의 결제 관련 정보는 전송되지 않습니다.
 
-## 5. 개인정보의 국외 이전
+## 5. 게임 알림
+
+게임 알림은 선택 사항입니다. 처음 실행할 때의 동의 화면이나 게임 설정에서 켜고 끌 수 있으며, Android 13 이상에서는 기기의 알림 권한도 허용해야 표시됩니다.
+
+알림을 켜면 에너지가 가득 찼을 때 기기 알림으로 알려 드립니다. 이 알림은 이용자의 기기 안에서 예약되어 표시됩니다. 알림을 위해 푸시 서버를 쓰지 않으며, 푸시 토큰이나 개인정보를 수집하거나 외부로 보내지 않습니다. 알림 설정과 동의한 시각은 기기 안에만 저장됩니다.
+
+밤 9시부터 다음 날 아침 8시까지는 알림을 보내지 않습니다.
+
+## 6. 개인정보의 국외 이전
 
 광고 제공과 결제 처리를 위해 2항과 4항의 정보가 아래와 같이 국외로 이전됩니다.
 
@@ -70,24 +78,25 @@ Unity는 이 정보를 결제 서비스 운영(중복 거래 확인 등)과 매�
 
 국외 이전을 원하지 않으면 3항의 방법으로 광고 ID를 삭제하거나 앱을 삭제할 수 있습니다. 다만 광고는 게임 운영에 필요하므로 광고 정보 전송을 완전히 막은 채로 게임을 이용하기는 어렵습니다. 결제 관련 정보는 유료 상품의 구매를 진행하지 않으면 전송되지 않습니다.
 
-## 6. 보유 기간과 파기
+## 7. 보유 기간과 파기
 
 개발자는 개인정보를 직접 보관하지 않습니다. 기기에 저장된 게임 기록은 앱을 삭제하면 즉시 지워집니다. Google과 Unity가 수집한 정보는 각 회사의 정책에 따라 보관·파기됩니다.
 
-## 7. 아동의 개인정보
+## 8. 아동의 개인정보
 
 게임은 만 13세 미만 아동을 대상으로 하지 않습니다. 개발자는 만 13세 미만 아동의 개인정보를 알면서 수집하지 않습니다. 보호자께서 자녀의 정보가 수집되었다고 생각하시면 아래 연락처로 알려 주세요.
 
-## 8. 이용자의 권리
+## 9. 이용자의 권리
 
 이용자는 언제든지 자신의 개인정보에 대해 열람, 정정, 삭제, 처리 정지를 요구할 수 있습니다. 개발자가 직접 보관하는 정보는 없으며, 광고 관련 정보는 3항의 방법이나 Google 계정 설정(https://myadcenter.google.com)에서 관리할 수 있습니다. 구매 내역은 Google Play 앱의 '결제 및 정기 결제' 메뉴에서 확인할 수 있습니다. Unity가 처리하는 정보는 Unity 개인정보처리방침에 안내된 방법으로 요청할 수 있습니다. 문의가 있으면 아래 연락처로 알려 주세요.
 
-## 9. 개인정보 보호책임자
+## 10. 개인정보 보호책임자
 
 - 개발자: Hoshino App Studio
 - 이메일: hoshino.appstudio@gmail.com
+- 이용약관: https://hoshinoapps.github.io/zoozooka-legal/terms
 
-## 10. 방침의 변경
+## 11. 방침의 변경
 
 이 방침이 바뀌면 이 페이지에 새 내용과 시행일을 게시합니다.
 
@@ -104,7 +113,7 @@ Hoshino App Studio ("we") makes the mobile game Zoozooka : Cannon Battle (Korean
 
 The Game has no sign-up or login. We do not collect your name, email address, phone number or any other personal information, and the Game does not send data to our own servers.
 
-Your game progress (stages, coins, energy, quests, sound settings, and a record of the purchases delivered to you) is stored only on your device. Uninstalling the Game deletes it.
+Your game progress (stages, coins, energy, quests, sound and notification settings, a record of your agreement to the terms, and a record of the purchases delivered to you) is stored only on your device. Uninstalling the Game deletes it.
 
 ## 2. Advertising (Google AdMob)
 
@@ -150,27 +159,36 @@ Unity uses this information to run its purchasing service (for example, to detec
 
 None of this purchase-related information is sent unless you start a purchase.
 
-## 5. International transfer
+## 5. Game notifications
+
+Game notifications are optional. You can turn them on or off on the first-launch consent screen or in the Game's settings. On Android 13 and later they are shown only if you also allow the device's notification permission.
+
+When they are on, the Game tells you when your energy is full. These notifications are scheduled and shown on your own device. The Game uses no push server for them and does not collect or send a push token or any personal information. Your notification choice and the time you agreed are stored only on your device.
+
+No notification is sent between 9 PM and 8 AM.
+
+## 6. International transfer
 
 The information in section 2 is sent to Google LLC, and the information in section 4 is sent to Unity Technologies. Each may process it in the United States and other countries where it operates, and keeps it for the periods set out in its own privacy policy.
 
-## 6. Retention and deletion
+## 7. Retention and deletion
 
 We do not keep personal information ourselves. Game data on your device is deleted when you uninstall the Game. Information collected by Google and Unity is kept and deleted under their own policies.
 
-## 7. Children
+## 8. Children
 
 The Game is not directed to children under 13. We do not knowingly collect personal information from children under 13. If you believe a child's information has been collected, please contact us.
 
-## 8. Your rights
+## 9. Your rights
 
 You may ask to access, correct, delete or stop the processing of your personal information. We hold none ourselves. You can manage ad-related information as described in section 3 or at https://myadcenter.google.com. You can see your purchase history in the Google Play app under Payments & subscriptions. For information handled by Unity, use the methods described in Unity's privacy policy. Contact us with any questions.
 
-## 9. Contact
+## 10. Contact
 
 - Developer: Hoshino App Studio
 - Email: hoshino.appstudio@gmail.com
+- Terms of Service: https://hoshinoapps.github.io/zoozooka-legal/terms
 
-## 10. Changes
+## 11. Changes
 
 If this policy changes, we will post the new version and its effective date on this page.
