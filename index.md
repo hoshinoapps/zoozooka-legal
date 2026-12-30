@@ -140,7 +140,7 @@ Unity는 이 정보를 결제 서비스 운영(중복 거래 확인 등)과 매�
 
 이용자는 언제든지 자신의 개인정보에 대해 열람, 정정, 삭제, 처리 정지를 요구할 수 있습니다.
 
-- 닉네임과 게스트 계정: 게임의 설정 → 정보 → 게임 탈퇴로 직접 삭제할 수 있습니다. 게임을 이미 삭제했다면 아래 연락처로 닉네임을 적어 보내 주세요. 확인한 뒤 삭제합니다.
+- 닉네임과 게스트 계정: 게임의 설정 → 정보 → 게임 탈퇴로 직접 삭제할 수 있습니다. 게임을 이미 삭제했다면 아래 연락처로 닉네임을 적어 보내 주세요. 확인한 뒤 삭제합니다. 자세한 방법: https://hoshinoapps.github.io/zoozooka-legal/delete
 - 이용 통계: 1항에 적힌 방법으로 수집을 멈출 수 있습니다.
 - 광고 관련 정보: 3항의 방법이나 Google 계정 설정(https://myadcenter.google.com)에서 관리할 수 있습니다.
 - 구매 내역: Google Play 앱의 '결제 및 정기 결제' 메뉴에서 확인할 수 있습니다.
@@ -280,7 +280,7 @@ The Game is not directed to children under 13 (under 14 in the Republic of Korea
 
 You may ask to access, correct, delete or stop the processing of your personal information.
 
-- Nickname and guest account: delete them yourself with Settings → Info → Delete Data in the Game. If you have already uninstalled the Game, e-mail us your nickname at the address below and we will delete them after checking.
+- Nickname and guest account: delete them yourself with Settings → Info → Delete Data in the Game. If you have already uninstalled the Game, e-mail us your nickname at the address below and we will delete them after checking. Steps: https://hoshinoapps.github.io/zoozooka-legal/delete
 - Usage statistics: stop the collection as described in section 1.
 - Ad-related information: manage it as described in section 3 or at https://myadcenter.google.com.
 - Purchase history: see the Google Play app under Payments & subscriptions.
