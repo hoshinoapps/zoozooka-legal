@@ -1,7 +1,13 @@
 # 동물 포격대 이용약관
 
-시행일: 2026년 12월 27일  
+시행일: 2027년 1월 6일 (2026년 12월 30일 공지)  
 개발자: Hoshino App Studio
+
+**변경 안내** (2026년 12월 30일 공지, 2027년 1월 6일 시행)
+
+- 2항: 게임을 이용할 수 있는 나이를 적었고, 이용자에게 불리한 변경은 게임 안 공지로도 알립니다.
+- 11항: 서비스 종료를 게임 안 공지로도 알리며, 쓰지 않은 유료 상품의 환급과 종료 후 환급 접수 기간을 정했습니다.
+- 시행일 전까지는 [2026년 12월 27일 시행 약관](https://github.com/hoshinoapps/zoozooka-legal/blob/359ca076cc38d7aa6664ed398dc199121009f193/terms.md)이 적용됩니다.
 
 ## 1. 목적
 
@@ -10,8 +16,9 @@
 ## 2. 약관의 효력과 변경
 
 - 이용자가 게임을 처음 실행할 때 나오는 동의 화면에서 약관에 동의하면 이 약관이 적용됩니다.
-- 개발자는 관련 법령을 어기지 않는 범위에서 약관을 바꿀 수 있습니다. 바뀐 약관은 시행일 7일 전(이용자에게 불리한 변경은 30일 전)부터 이 페이지에 알립니다.
+- 개발자는 관련 법령을 어기지 않는 범위에서 약관을 바꿀 수 있습니다. 바뀐 약관은 시행일 7일 전(이용자에게 불리한 변경은 30일 전)부터 이 페이지에 알리고, 이용자에게 불리한 변경은 게임 안 공지로도 알립니다.
 - 중요한 변경이 있으면 게임 안에서 다시 동의를 받습니다. 바뀐 약관에 동의하지 않는 이용자는 게임 이용을 그만두고 앱을 삭제할 수 있습니다.
+- 게임은 만 14세 이상(대한민국 밖에서는 만 13세 이상)인 분이 이용할 수 있으며, 처음 실행할 때 나오는 동의 화면에서 이를 확인합니다.
 
 ## 3. 서비스의 내용
 
@@ -69,7 +76,9 @@
 ## 11. 서비스의 변경과 종료
 
 - 개발자는 운영상·기술상 필요에 따라 게임의 일부 또는 전부를 바꾸거나 종료할 수 있습니다.
-- 게임 서비스를 종료할 때에는 종료일 30일 전까지 이 페이지와 스토어 페이지에 알립니다.
+- 게임 서비스를 종료할 때에는 종료일 30일 전까지 게임 안 공지와 이 페이지, 스토어 페이지에 알립니다.
+- 서비스 종료일 기준으로 사용하지 않았거나 사용 기간이 남아 있는 유료 상품은 「콘텐츠이용자보호지침」에 따라 그에 상당하는 금액을 환급합니다. 무료로 받은 재화와 아이템은 환급 대상이 아닙니다.
+- 서비스가 종료된 뒤에도 30일 이상 14항의 문의처에서 환급 신청을 받습니다.
 
 ## 12. 책임의 제한
 
@@ -91,8 +100,14 @@
 
 # Zoozooka : Cannon Battle Terms of Service
 
-Effective date: December 27, 2026  
+Effective date: January 6, 2027 (announced December 30, 2026)  
 Developer: Hoshino App Studio
+
+**What changes** (announced December 30, 2026, in effect from January 6, 2027)
+
+- Section 2: states the age from which the game may be used, and changes that are unfavourable to you are also announced in the game.
+- Section 11: the end of the service is also announced in the game, and unused paid products are refunded, with refund requests accepted after the service ends.
+- Until the effective date, the [terms in effect since December 27, 2026](https://github.com/hoshinoapps/zoozooka-legal/blob/359ca076cc38d7aa6664ed398dc199121009f193/terms.md) apply.
 
 ## 1. Purpose
 
@@ -101,8 +116,9 @@ These terms set out the rights, duties and responsibilities between Hoshino App 
 ## 2. Acceptance and changes
 
 - These terms apply once you agree to them on the consent screen shown when you first open the game.
-- The developer may change these terms where the law allows. Changes are posted on this page at least 7 days before they take effect (30 days for changes that are unfavourable to you).
+- The developer may change these terms where the law allows. Changes are posted on this page at least 7 days before they take effect (30 days for changes that are unfavourable to you), and unfavourable changes are also announced in the game.
 - For important changes the game asks for your agreement again. If you do not agree to the changed terms, you may stop using the game and delete the app.
+- The game is for players aged 14 or older in the Republic of Korea and 13 or older elsewhere. The consent screen shown when you first open the game asks you to confirm this.
 
 ## 3. The service
 
@@ -160,7 +176,9 @@ All rights in the game and its art, music, text and program belong to the develo
 ## 11. Changes to and end of the service
 
 - The developer may change or end all or part of the game for operational or technical reasons.
-- If the game service is to end, notice is given on this page and on the store page at least 30 days before the end date.
+- If the game service is to end, notice is given in the game, on this page and on the store page at least 30 days before the end date.
+- Paid products that are unused, or whose period of use has not run out, on the end date are refunded for the corresponding amount under the applicable consumer-protection rules. Currency and items received for free are not refunded.
+- Refund requests are accepted at the contact in section 14 for at least 30 days after the service ends.
 
 ## 12. Limitation of liability
 

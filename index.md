@@ -1,7 +1,13 @@
 # 동물 포격대 개인정보처리방침
 
-시행일: 2026년 12월 27일  
+시행일: 2027년 1월 6일 (2026년 12월 30일 공지)  
 개발자: Hoshino App Studio
+
+**변경 안내** (2026년 12월 30일 공지, 2027년 1월 6일 시행)
+
+- 1항: 처음 실행할 때 나이를 확인하는 방식을 적었습니다.
+- 8항: 대상에서 제외하는 아동의 나이를 대한민국에서는 만 14세 미만으로 바꿨습니다(이전: 만 13세 미만).
+- 시행일 전까지는 [2026년 12월 27일 시행 방침](https://github.com/hoshinoapps/zoozooka-legal/blob/359ca076cc38d7aa6664ed398dc199121009f193/index.md)이 적용됩니다.
 
 Hoshino App Studio(이하 "개발자")는 모바일 게임 「동물 포격대」(영문명 Zoozooka : Cannon Battle, 이하 "게임")를 이용하는 분의 개인정보를 소중히 다루며, 「개인정보 보호법」 등 관련 법령을 지킵니다. 이 방침은 게임이 어떤 정보를 어떻게 다루는지 알려 드립니다.
 
@@ -10,6 +16,8 @@ Hoshino App Studio(이하 "개발자")는 모바일 게임 「동물 포격대�
 게임에는 회원가입이나 로그인이 없습니다. 개발자는 이름, 이메일, 전화번호 같은 개인정보를 직접 수집하지 않으며, 별도의 서버로 전송하지도 않습니다.
 
 게임 진행 상황(스테이지 기록, 코인, 에너지, 퀘스트, 소리·알림 설정, 약관에 동의한 기록, 구매한 상품의 지급 기록 등)은 이용자의 기기 안에만 저장됩니다. 앱을 삭제하면 이 정보도 함께 지워집니다.
+
+게임을 처음 실행할 때 나이를 확인합니다. "만 14세 이상입니다"(대한민국 밖에서는 만 13세 이상) 항목에 표시하는 방식이며, 생년월일 같은 정보는 받지 않습니다. 동의한 사실과 시각은 기기 안에만 저장됩니다.
 
 ## 2. 광고(Google AdMob)
 
@@ -84,7 +92,7 @@ Unity는 이 정보를 결제 서비스 운영(중복 거래 확인 등)과 매�
 
 ## 8. 아동의 개인정보
 
-게임은 만 13세 미만 아동을 대상으로 하지 않습니다. 개발자는 만 13세 미만 아동의 개인정보를 알면서 수집하지 않습니다. 보호자께서 자녀의 정보가 수집되었다고 생각하시면 아래 연락처로 알려 주세요.
+게임은 만 14세 미만(대한민국 밖에서는 만 13세 미만) 아동을 대상으로 하지 않으며, 처음 실행할 때 나이를 확인합니다. 개발자는 이 나이 미만 아동의 개인정보를 알면서 수집하지 않습니다. 보호자께서 자녀의 정보가 수집되었다고 생각하시면 아래 연락처로 알려 주세요. 확인되는 대로 필요한 조치를 합니다.
 
 ## 9. 이용자의 권리
 
@@ -104,8 +112,14 @@ Unity는 이 정보를 결제 서비스 운영(중복 거래 확인 등)과 매�
 
 # Zoozooka : Cannon Battle Privacy Policy
 
-Effective date: December 27, 2026  
+Effective date: January 6, 2027 (announced December 30, 2026)  
 Developer: Hoshino App Studio
+
+**What changes** (announced December 30, 2026, in effect from January 6, 2027)
+
+- Section 1: describes how the Game confirms your age at first launch.
+- Section 8: in the Republic of Korea the Game is not directed to children under 14 (before: under 13).
+- Until the effective date, the [policy in effect since December 27, 2026](https://github.com/hoshinoapps/zoozooka-legal/blob/359ca076cc38d7aa6664ed398dc199121009f193/index.md) applies.
 
 Hoshino App Studio ("we") makes the mobile game Zoozooka : Cannon Battle (Korean title: 동물 포격대, the "Game"). This policy explains what information the Game handles and how.
 
@@ -114,6 +128,8 @@ Hoshino App Studio ("we") makes the mobile game Zoozooka : Cannon Battle (Korean
 The Game has no sign-up or login. We do not collect your name, email address, phone number or any other personal information, and the Game does not send data to our own servers.
 
 Your game progress (stages, coins, energy, quests, sound and notification settings, a record of your agreement to the terms, and a record of the purchases delivered to you) is stored only on your device. Uninstalling the Game deletes it.
+
+The first launch asks you to confirm your age by ticking a line ("I am 14 or older" in the Republic of Korea, "13 or older" elsewhere). We do not ask for your date of birth. The fact and time of your agreement are stored on your device only.
 
 ## 2. Advertising (Google AdMob)
 
@@ -177,7 +193,7 @@ We do not keep personal information ourselves. Game data on your device is delet
 
 ## 8. Children
 
-The Game is not directed to children under 13. We do not knowingly collect personal information from children under 13. If you believe a child's information has been collected, please contact us.
+The Game is not directed to children under 13 (under 14 in the Republic of Korea), and asks you to confirm your age the first time you open it. We do not knowingly collect personal information from children under that age. If you believe a child's information has been collected, please contact us and we will act on it promptly.
 
 ## 9. Your rights
 
