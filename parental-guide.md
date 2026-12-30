@@ -1,5 +1,7 @@
 # 동물 포격대 보호자용 가이드
 
+[繁體中文](https://hoshinoapps.github.io/zoozooka-legal/zh-tw/parental-guide)
+
 게시일: 2026년 12월 30일  
 개발자: Hoshino App Studio
 

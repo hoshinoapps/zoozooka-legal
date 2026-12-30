@@ -1,5 +1,7 @@
 # 동물 포격대 이용약관
 
+[繁體中文](https://hoshinoapps.github.io/zoozooka-legal/zh-tw/terms)
+
 시행일: 2027년 1월 6일 (2026년 12월 30일 공지)  
 개발자: Hoshino App Studio
 
