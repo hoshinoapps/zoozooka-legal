@@ -6,7 +6,8 @@
 **변경 안내** (2026년 12월 30일 공지, 2027년 1월 6일 시행)
 
 - 2항: 게임을 이용할 수 있는 나이를 적었고, 이용자에게 불리한 변경은 게임 안 공지로도 알립니다.
-- 11항: 서비스 종료를 게임 안 공지로도 알리며, 쓰지 않은 유료 상품의 환급과 종료 후 환급 접수 기간을 정했습니다.
+- 3항·4항: 닉네임(한 번 정하면 바꿀 수 없고 다른 이용자와 겹치지 않음), 이용자 번호(MID), 게임 탈퇴를 적었습니다.
+- 11항: 서비스 종료를 게임 안 공지로도 알리며, 쓰지 않은 유료 상품의 환급과 종료 후 환급 접수 기간을 정했습니다. 유료 재화와 무료 재화를 따로 기록하고 유료 재화를 먼저 차감합니다.
 - 시행일 전까지는 [2026년 12월 27일 시행 약관](https://github.com/hoshinoapps/zoozooka-legal/blob/359ca076cc38d7aa6664ed398dc199121009f193/terms.md)이 적용됩니다.
 
 ## 1. 목적
@@ -23,14 +24,18 @@
 ## 3. 서비스의 내용
 
 - 게임은 무료로 내려받아 즐길 수 있으며, 일부 유료 상품과 광고가 있습니다.
-- 게임에는 회원가입이나 로그인이 없습니다.
+- 게임에는 이용자가 직접 하는 회원가입이나 로그인이 없습니다. 닉네임을 정할 때 기기에 묶인 게스트 계정이 자동으로 만들어집니다.
+- 닉네임은 게임을 처음 실행할 때 한 번 정하며, 정한 뒤에는 바꿀 수 없습니다. 다른 이용자가 쓰고 있는 닉네임은 쓸 수 없고, 닉네임을 정하려면 인터넷 연결이 필요합니다.
 - 개발자는 게임의 내용(스테이지, 영웅, 아이템, 보상, 밸런스 등)을 더 나은 서비스를 위해 추가하거나 바꿀 수 있습니다.
 
 ## 4. 게임 데이터의 저장
 
-- 게임 진행 상황(스테이지 기록, 코인, 에너지, 아이템, 우편함 등)은 이용자의 기기 안에만 저장됩니다. 개발자의 서버에는 저장되지 않습니다.
+- 게임 진행 상황(스테이지 기록, 코인, 에너지, 아이템, 우편함 등)은 이용자의 기기 안에만 저장됩니다. 개발자의 서버에는 저장되지 않습니다. 닉네임만 다른 이용자와 겹치지 않도록 닉네임 저장소에 등록됩니다.
 - 앱을 삭제하거나, 앱 데이터를 지우거나, 기기를 바꾸거나 초기화하면 저장된 진행 상황과 아직 쓰지 않은 재화가 사라지며, 개발자가 이를 복구해 드릴 수 없습니다.
+- 닉네임은 기기에 묶여 있습니다. 같은 기기에 게임을 다시 설치하면 쓰던 닉네임을 되찾지만, 기기를 바꾸거나 초기화하면 이전 닉네임을 다시 쓸 수 없습니다.
 - 한 번 사면 계속 유지되는 상품(광고 패스)은 같은 Google 계정으로 다시 설치하면 Google Play 구매 기록을 통해 복원됩니다.
+- 게임 데이터에는 이용자를 구분하는 번호(MID)가 들어 있습니다. MID는 기기에서 무작위로 만들어지며, 이용자가 문의할 때 직접 알려 주는 경우에만 개발자에게 전달됩니다.
+- 게임의 설정 > 정보 > 게임 탈퇴에서 기기에 저장된 게임 데이터를 모두 삭제할 수 있습니다. 이때 닉네임 등록과 게스트 계정도 함께 삭제되므로 인터넷 연결이 필요하며, 그 닉네임은 다른 이용자가 쓸 수 있게 됩니다. 삭제한 게임 기록과 사용하지 않은 재화는 복구되지 않습니다. 광고 패스는 구매 복구로 다시 받을 수 있습니다.
 
 ## 5. 유료 상품과 결제
 
@@ -79,6 +84,8 @@
 - 게임 서비스를 종료할 때에는 종료일 30일 전까지 게임 안 공지와 이 페이지, 스토어 페이지에 알립니다.
 - 서비스 종료일 기준으로 사용하지 않았거나 사용 기간이 남아 있는 유료 상품은 「콘텐츠이용자보호지침」에 따라 그에 상당하는 금액을 환급합니다. 무료로 받은 재화와 아이템은 환급 대상이 아닙니다.
 - 서비스가 종료된 뒤에도 30일 이상 14항의 문의처에서 환급 신청을 받습니다.
+- 유료로 구매한 재화와 무료로 받은 재화는 따로 기록하며, 게임의 설정 > 정보 > 유료/무료 재화에서 확인할 수 있습니다.
+- 재화를 사용할 때는 유료로 구매한 재화가 먼저 차감됩니다.
 
 ## 12. 책임의 제한
 
@@ -106,7 +113,8 @@ Developer: Hoshino App Studio
 **What changes** (announced December 30, 2026, in effect from January 6, 2027)
 
 - Section 2: states the age from which the game may be used, and changes that are unfavourable to you are also announced in the game.
-- Section 11: the end of the service is also announced in the game, and unused paid products are refunded, with refund requests accepted after the service ends.
+- Sections 3 and 4: the nickname (fixed once set, and not shared with any other player), the user number (MID) and Delete Data.
+- Section 11: the end of the service is also announced in the game, and unused paid products are refunded, with refund requests accepted after the service ends. Purchased and free currency are recorded separately and purchased currency is spent first.
 - Until the effective date, the [terms in effect since December 27, 2026](https://github.com/hoshinoapps/zoozooka-legal/blob/359ca076cc38d7aa6664ed398dc199121009f193/terms.md) apply.
 
 ## 1. Purpose
@@ -123,14 +131,18 @@ These terms set out the rights, duties and responsibilities between Hoshino App 
 ## 3. The service
 
 - The game is free to download and play. It offers some paid products and shows ads.
-- The game has no sign-up or login.
+- The game has no sign-up or login for you to go through. A guest account tied to your device is created automatically when you set your nickname.
+- You set your nickname once, when you first open the game, and it cannot be changed afterwards. A nickname another player is using cannot be taken, and setting one requires an internet connection.
 - The developer may add to or change the game's content (stages, heroes, items, rewards, balance and so on) to improve it.
 
 ## 4. Where your game data is kept
 
-- Your progress (stage records, coins, energy, items, mailbox and so on) is stored only on your device. It is not stored on the developer's servers.
+- Your progress (stage records, coins, energy, items, mailbox and so on) is stored only on your device. It is not stored on the developer's servers. Only your nickname is registered in the nickname registry, so that no other player can take the same one.
 - If you delete the app, clear its data, or change or reset your device, your progress and any unused currency are lost and the developer cannot restore them.
+- Your nickname is tied to your device. Reinstalling the game on the same device gives it back to you; after changing or resetting your device you cannot use your earlier nickname again.
 - A product that stays owned once bought (the Ad Pass) is restored through your Google Play purchase history when you reinstall with the same Google account.
+- Your game data includes a number that identifies it (MID). The MID is made at random on your device and reaches the developer only when you include it in a message to us.
+- You can erase all game data on the device under Settings > Info > Delete Data. This also deletes your nickname registration and guest account, so it requires an internet connection, and the nickname becomes available to other players. Erased progress and unused currency cannot be restored. The Ad Pass can be received again with Restore Purchases.
 
 ## 5. Paid products and payment
 
@@ -179,6 +191,8 @@ All rights in the game and its art, music, text and program belong to the develo
 - If the game service is to end, notice is given in the game, on this page and on the store page at least 30 days before the end date.
 - Paid products that are unused, or whose period of use has not run out, on the end date are refunded for the corresponding amount under the applicable consumer-protection rules. Currency and items received for free are not refunded.
 - Refund requests are accepted at the contact in section 14 for at least 30 days after the service ends.
+- Purchased and free currency are recorded separately; you can check both in Settings > Info > Paid / Free.
+- When currency is spent, purchased currency is used first.
 
 ## 12. Limitation of liability
 

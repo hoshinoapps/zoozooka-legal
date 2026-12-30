@@ -9,7 +9,7 @@
 
 - 무료 게임이며, 게임 안에 유료 상품(일회성 상품)과 보상형 광고가 있습니다.
 - 회원가입이나 로그인이 없습니다. 채팅처럼 다른 이용자와 대화하는 기능도 없습니다.
-- 게임 기록은 자녀가 쓰는 기기 안에만 저장됩니다.
+- 게임 기록은 자녀가 쓰는 기기 안에만 저장됩니다. 닉네임만 다른 이용자와 겹치지 않도록 서버에 등록됩니다.
 - 결제는 모두 Google Play가 처리합니다.
 
 ## 1. 몇 살부터 할 수 있나요?
@@ -67,7 +67,12 @@ Google 계정의 비밀번호도 바꿔 두는 것이 좋습니다.
 
 ## 8. 자녀의 개인정보는 어떻게 다루나요?
 
-게임은 이름, 이메일, 전화번호 같은 개인정보를 받지 않습니다. 게임 기록은 기기 안에만 저장되며 개발자의 서버로 보내지 않습니다. 광고와 결제 과정에서 Google과 Unity가 다루는 정보는 [개인정보처리방침](https://hoshinoapps.github.io/zoozooka-legal/)에 적혀 있습니다.
+게임은 이름, 이메일, 전화번호를 받지 않습니다. 게임 기록은 기기 안에만 저장됩니다.
+
+- 닉네임은 다른 이용자와 겹치지 않도록 서버(닉네임 저장소)에 등록됩니다. 한 번 정하면 바꿀 수 없으니, 실명이나 연락처가 들어가지 않는 이름으로 정하도록 알려 주세요.
+- 약관에 동의한 뒤부터 게임 이용 통계(어느 스테이지를 했는지 등)가 게임 개선을 위해 수집됩니다. 닉네임과는 연결되지 않습니다.
+
+자세한 내용과 광고·결제 과정에서 Google과 Unity가 다루는 정보는 [개인정보처리방침](https://hoshinoapps.github.io/zoozooka-legal/)에 적혀 있습니다.
 
 ## 9. 이용 시간을 관리하려면?
 
@@ -76,7 +81,7 @@ Google 계정의 비밀번호도 바꿔 두는 것이 좋습니다.
 
 ## 10. 게임 기록을 지우려면?
 
-게임 안 **설정 → 정보 → 게임 탈퇴**에서 기기에 저장된 게임 데이터를 모두 지울 수 있습니다. 앱을 삭제해도 지워집니다.
+게임 안 **설정 → 정보 → 게임 탈퇴**에서 기기에 저장된 게임 데이터를 모두 지울 수 있습니다. 서버에 등록된 닉네임도 함께 삭제되며, 이때 인터넷 연결이 필요합니다. 앱만 삭제하면 기기의 기록은 지워지지만 닉네임 등록은 남으므로, 닉네임까지 지우려면 게임 탈퇴를 먼저 하거나 아래 문의처로 알려 주세요.
 
 - 지운 기록과 남아 있던 재화는 되돌릴 수 없습니다.
 - 광고 패스는 같은 Google 계정으로 다시 설치한 뒤 설정 → 정보 → 구매 복구에서 되찾을 수 있습니다.
@@ -99,7 +104,7 @@ At a glance:
 
 - The game is free, with paid products (one-time purchases) and rewarded ads.
 - There is no sign-up or login, and no chat or other way to talk to other players.
-- Game progress is kept only on the device your child uses.
+- Game progress is kept only on the device your child uses. Only the nickname is registered on a server, so that no two players share one.
 - All payments are handled by Google Play.
 
 ## 1. From what age?
@@ -157,7 +162,12 @@ See sections 2 and 3 of the [Privacy Policy](https://hoshinoapps.github.io/zoozo
 
 ## 8. What happens to my child's personal data?
 
-The game does not collect names, e-mail addresses or phone numbers. Game progress stays on the device and is not sent to a developer server. What Google and Unity process for ads and payments is described in the [Privacy Policy](https://hoshinoapps.github.io/zoozooka-legal/).
+The game does not ask for names, e-mail addresses or phone numbers. Game progress stays on the device.
+
+- The nickname is registered on a server (the nickname registry) so that no two players share one. It cannot be changed once set, so please have your child pick a name without a real name or contact details in it.
+- Once the terms are agreed to, usage statistics (which stages were played and so on) are collected to improve the game. They are not linked to the nickname.
+
+Details, and what Google and Unity process for ads and payments, are in the [Privacy Policy](https://hoshinoapps.github.io/zoozooka-legal/).
 
 ## 9. How do I manage play time?
 
@@ -166,7 +176,7 @@ The game does not collect names, e-mail addresses or phone numbers. Game progres
 
 ## 10. How do I erase the game's data?
 
-In the game, **Settings → Info → Delete Data** erases everything the game keeps on the device. Deleting the app erases it too.
+In the game, **Settings → Info → Delete Data** erases everything the game keeps on the device. The nickname registered on the server is deleted with it, which requires an internet connection. Deleting only the app erases what is on the device but leaves the nickname registered; to remove the nickname too, use Delete Data first or write to the contact below.
 
 - Erased progress and remaining currency cannot be restored.
 - The Ad Pass comes back after reinstalling with the same Google account: Settings → Info → Restore.
